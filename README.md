@@ -4,6 +4,8 @@ Guard your repo from Hacktoberfest drive-by pull requests. HacktoberSentinel is 
 
 > Fixed typo.
 
+- Added my name.
+
 ## Quick Start
 
 Add a workflow like `.github/workflows/spam-check.yml` to your repository:
