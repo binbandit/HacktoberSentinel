@@ -2,6 +2,8 @@
 
 Guard your repo from Hacktoberfest drive-by pull requests. HacktoberSentinel is a drop-in GitHub Action that scores incoming PRs against lightweight rules (README-only edits, contributor list bumps, generic bodies, newbie authors, and custom regex) and labels or closes suspicious submissions before they clutter your queue.
 
+> Fixed typo.
+
 ## Quick Start
 
 Add a workflow like `.github/workflows/spam-check.yml` to your repository:
